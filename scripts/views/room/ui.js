@@ -22,7 +22,7 @@ function renderRoomHTML() {
     <header class="bg-white/80 backdrop-blur-md border-b border-navy/5 px-4 py-3 flex items-center justify-between shrink-0 shadow-sm z-10">
       <div class="flex items-center gap-3">
         <a href="/" class="font-display text-xl select-none" onclick="event.preventDefault(); navigateTo('/');">
-          <span class="logo-letter logo-k">K</span><span class="logo-letter logo-i">i</span><span class="logo-letter logo-f">f</span><span class="logo-letter logo-u">u</span><span class="logo-letter logo-g">g</span><span class="logo-letter logo-a">a</span>
+          <span class="logo-letter logo-k">K</span><span class="logo-letter logo-i">i</span><span class="logo-letter logo-f">F</span><span class="logo-letter logo-u">u</span><span class="logo-letter logo-g">G</span><span class="logo-letter logo-a">a</span>
         </a>
         <span class="hidden sm:inline text-navy/40 mx-1">|</span>
         <div class="flex items-center gap-2 bg-warm/80 rounded-full px-3 py-1 text-sm font-semibold text-navy/70">
