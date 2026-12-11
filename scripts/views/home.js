@@ -199,7 +199,7 @@ function renderHomeView() {
       </div>
       <section class="relative px-4 pt-16 pb-12 md:pt-24 md:pb-16 flex flex-col items-center text-center">
         <h1 class="text-6xl md:text-8xl lg:text-9xl font-display tracking-tight select-none mb-3 animate-fade-up relative z-10">
-          <span class="logo-letter logo-k">K</span><span class="logo-letter logo-i">i</span><span class="logo-letter logo-f">f</span><span class="logo-letter logo-u">u</span><span class="logo-letter logo-g">g</span><span class="logo-letter logo-a">a</span>
+          <span class="logo-letter logo-k">K</span><span class="logo-letter logo-i">i</span><span class="logo-letter logo-f">F</span><span class="logo-letter logo-u">u</span><span class="logo-letter logo-g">G</span><span class="logo-letter logo-a">a</span>
         </h1>
         <p class="text-xl md:text-2xl font-semibold text-navy/80 mb-2 animate-fade-up relative z-10" style="animation-delay: 0.15s;">
           <span style="color: #E53935">Kind</span> <span style="color: #1E88E5">Funny</span> <span style="color:#F48FB1">Games</span>
@@ -304,7 +304,7 @@ function renderHomeView() {
       <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-navy/60">
         <div class="flex flex-wrap items-center gap-2">
           <span class="font-display text-lg text-navy/70 select-none">
-            <span class="logo-letter logo-k text-base">K</span><span class="logo-letter logo-i text-base">i</span><span class="logo-letter logo-f text-base">f</span><span class="logo-letter logo-u text-base">u</span><span class="logo-letter logo-g text-base">g</span><span class="logo-letter logo-a text-base">a</span>
+            <span class="logo-letter logo-k text-base">K</span><span class="logo-letter logo-i text-base">i</span><span class="logo-letter logo-f text-base">F</span><span class="logo-letter logo-u text-base">u</span><span class="logo-letter logo-g text-base">G</span><span class="logo-letter logo-a text-base">a</span>
           </span>
           <span class="hidden md:inline mx-2">•</span>
           <span>Kind. Funny. Games.</span>
